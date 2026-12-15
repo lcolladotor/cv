@@ -308,14 +308,22 @@ getDownloads <- function(pkg, type = "software") {
 }
 ```
 
+### Bioconductor: maintainer role
+
+[recount3](http://bioconductor.org/packages/recount3): Explore and download data from the recount3 project -- `r getDownloads('recount3')` downloads. [biocthis](http://bioconductor.org/packages/biocthis): Automate package and project setup for Bioconductor packages -- `r getDownloads('biocthis')` downloads. [megadepth](http://bioconductor.org/packages/megadepth): BigWig and BAM related utilities -- `r getDownloads('megadepth')` downloads. [GenomicState](http://bioconductor.org/packages/GenomicState): data for derfinder analyses -- `r getDownloads('GenomicState', type = "annotation")` downloads. [recount](http://bioconductor.org/packages/recount): Explore and download data from the recount2 project -- `r getDownloads('recount')` downloads. [derfinder](http://bioconductor.org/packages/derfinder): Annotation-agnostic differential expression analysis of RNA-seq data at base-pair resolution via the DER Finder approach -- `r getDownloads('derfinder')` downloads. [derfinderPlot](http://bioconductor.org/packages/derfinderPlot): plotting functions for derfinder results -- `r getDownloads('derfinderPlot')` downloads. [regionReport](http://bioconductor.org/packages/regionReport): Generate HTML or PDF reports for a set of genomic regions or DESeq2/edgeR results -- `r getDownloads('regionReport')` downloads. [derfinderHelper](http://bioconductor.org/packages/derfinderHelper): helper functions for derfinder package -- `r getDownloads('derfinderHelper')` downloads. [derfinderData](http://bioconductor.org/packages/derfinderData): data for derfinder examples -- `r getDownloads('derfinderData', type = "experiment")` downloads.
+
+N/A
+
+2026 - 2014
+
 ### Bioconductor: author role
 
-[recount3](http://bioconductor.org/packages/recount3): Explore and download data from the recount3 project -- `r getDownloads('recount3')` downloads. [biocthis](http://bioconductor.org/packages/biocthis): Automate package and project setup for Bioconductor packages -- `r getDownloads('biocthis')` downloads. [megadepth](http://bioconductor.org/packages/megadepth): BigWig and BAM related utilities -- `r getDownloads('megadepth')` downloads. [spatialLIBD](http://bioconductor.org/packages/LIBD): LIBD Visium spatial transcriptomics human pilot data inspector -- `r getDownloads('spatialLIBD', type = "experiment")` downloads. [GenomicState](http://bioconductor.org/packages/GenomicState): data for derfinder analyses -- `r getDownloads('GenomicState', type = "annotation")` downloads. [recount](http://bioconductor.org/packages/recount): Explore and download data from the recount2 project -- `r getDownloads('recount')` downloads. [derfinder](http://bioconductor.org/packages/derfinder): Annotation-agnostic differential expression analysis of RNA-seq data at base-pair resolution via the DER Finder approach -- `r getDownloads('derfinder')` downloads. [derfinderPlot](http://bioconductor.org/packages/derfinderPlot): plotting functions for derfinder results -- `r getDownloads('derfinderPlot')` downloads. [regionReport](http://bioconductor.org/packages/regionReport): Generate HTML or PDF reports for a set of genomic regions or DESeq2/edgeR results -- `r getDownloads('regionReport')` downloads. [derfinderHelper](http://bioconductor.org/packages/derfinderHelper): helper functions for derfinder package -- `r getDownloads('derfinderHelper')` downloads. [derfinderData](http://bioconductor.org/packages/derfinderData): data for derfinder examples -- `r getDownloads('derfinderData', type = "experiment")` downloads.
+[spatialLIBD](http://bioconductor.org/packages/LIBD): LIBD Visium spatial transcriptomics human pilot data inspector -- `r getDownloads('spatialLIBD', type = "experiment")` downloads.
 
 
 N/A
 
-2014 - 2024
+2026 - 2020
 
 ```{r 'software'}
 print_section(position_data, 'software')
