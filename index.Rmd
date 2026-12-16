@@ -7,6 +7,8 @@ output:
     css: ['nstrayer_cv/css/styles.css', 'resume']
     # set it to true for a self-contained HTML page but it'll take longer to render
     self_contained: true
+    includes:
+      in_header: favicon.html
 ---
 
 ```{r 'setup', include=FALSE}
